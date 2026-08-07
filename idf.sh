@@ -29,6 +29,19 @@ if [[ ! -d "$APP_DIR" || ! -f "$APP_DIR/CMakeLists.txt" ]]; then
     exit 1
 fi
 
+app_default_target() {
+    local defaults_file="$APP_DIR/sdkconfig.defaults"
+    if [[ -f "$defaults_file" ]]; then
+        local target
+        target="$(sed -n 's/^CONFIG_IDF_TARGET="\(.*\)"/\1/p' "$defaults_file" | head -n 1)"
+        if [[ -n "$target" ]]; then
+            echo "$target"
+            return
+        fi
+    fi
+    echo "esp32s2"
+}
+
 run_idf() {
     docker compose -f "$ROOT_DIR/docker-compose.yml" run --rm \
         -e ESPPORT="$ESPPORT" \
@@ -71,7 +84,7 @@ case "${1:-shell}" in
         ;;
     build)
         if [[ ! -f "$APP_DIR/sdkconfig" ]]; then
-            idf_py "set-target esp32s2"
+            idf_py "set-target $(app_default_target)"
         fi
         idf_py "build"
         ;;

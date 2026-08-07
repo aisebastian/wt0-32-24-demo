@@ -1,0 +1,13 @@
+FPC connector   GPIO    Demo toggle interval
+EXT_IO1         19      0.5 s  (multiplexed with USB D-)
+EXT_IO2         20      1.0 s  (multiplexed with USB D+)
+EXT_IO3         2       2.0 s
+EXT_IO4         1       3.0 s
+
+On-board (not on FPC header):
+Hall speed      5
+Hall direction  6
+Button          3
+Haptic motor    7
+LED ring data   4
+LCD backlight   38
