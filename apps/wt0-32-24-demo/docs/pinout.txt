@@ -1,0 +1,5 @@
+Board   GPIO
+io1     2
+io2     42
+io20    41
+io19    40

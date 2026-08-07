@@ -1,0 +1,78 @@
+16:44:26.449 -> I Speed      : 80MHz[0m
+16:44:26.449 -> [0;32mI (36) boot.esp32s2: SPI Mode       : QIO[0m
+16:44:26.449 -> [0;32mI (40) boot.esp32s2: SPI Flash Size : 4MB[0m
+16:44:26.449 -> [0;32mI (45) boot: Enabling RNG early entropy source...[0m
+16:44:26.449 -> [0;32mI (51) boot: Partition Table:[0m
+16:44:26.449 -> [0;32mI (54) boot: ## Label            Usage          Type ST Offset   Length[0m
+16:44:26.449 -> [0;32mI (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+16:44:26.449 -> [0;32mI (69) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+16:44:26.449 -> es)[0m
+16:44:28.966 -> [0;32mI (544) lvgl_helpers: Initializing SPI bus...[0m
+16:44:28.966 -> [0;32mI (554) disp_spi: Adding SPI device[0m
+16:44:28.966 -> [0;32mI (554) disp_spi: Clock speed: 20000000Hz, mode: 2, CS pin: 34[0m
+16:44:28.966 -> ST7789 initialization.
+16:44:28.966 -> Disabling backlight.
+16:44:28.966 -> [0;32mI (964) st7789: Display orientation: PORTRAIT_INVERTED[0m
+16:44:28.966 -> [0;32mI (964) st7789: 0x36 command value: 0x00[0m
+16:44:28.966 -> [0;32mI (964) example: write custom efuse fields[0m
+16:44:28.966 -> 
+
+16:44:28.966 -> Enabling backlight.
+16:44:28.966 -> [0;32mI (2544) gpio: GPIO[41]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+16:44:28.966 -> [0;32mI (2544) gpio: GPIO[40]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+16:44:28.966 -> [0;32mI (2544) gpio: GPIO[2]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+16:44:28.966 -> [0;32mI (2554) gpio: GPIO[42]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+16:44:29.198 -> used:  20608 ( 63 %), frag:   1 %, biggest free:  12152
+16:44:29.198 -> [0;32mI (2824) MT8901: DIR: 1[0m
+16:44:29.198 -> [0;32mI (2824) MT8901: msg: 1[0m
+16:44:29.959 -> [0;32mI (3564) wifi_manager: Set STA IP String to: 0.0.0.0[0m
+16:44:30.952 -> inram=82328, outram=0
+16:44:30.952 -> [0;32mI (4574) system_api: Base MAC address is not set[0m
+16:44:30.985 -> [0;32mI (4574) system_api: read default base MAC address from EFUSE[0m
+16:44:30.985 -> [0;32mI (4574) wifi_init: rx ba win: 6[0m
+16:44:30.985 -> [0;32mI (4574) wifi_init: tcpip mbox: 32[0m
+16:44:30.985 -> [0;32mI (4584) wifi_init: udp mbox: 6[0m
+16:44:30.985 -> [0;32mI (4584) wifi_init: tcp mbox: 6[0m
+16:44:30.985 -> [0;32mI (4584) wifi_init: tcp tx win: 5744[0m
+16:44:30.985 -> [0;32mI (4594) wifi_init: tcp rx win: 5744[0m
+16:44:30.985 -> [0;32mI (4594) wifi_init: tcp mss: 1440[0m
+16:44:30.985 -> [0;32mI (4604) wifi_init: WiFi IRAM OP enabled[0m
+16:44:31.018 -> [0;32mI (4604) wifi_init: WiFi RX IRAM OP enabled[0m
+16:44:31.018 -> inram=53888, outram=0
+16:44:31.018 -> [0;32mI (4624) phy_init: phy_version 1800,e7ef680,Apr 13 2021,11:45:08[0m
+16:44:31.118 -> [0;32mI (4694) wifi_manager: WIFI_EVENT_STA_START[0m
+16:44:31.118 -> [0;32mI (4694) wifi_manager: MESSAGE: ORDER_LOAD_AND_RESTORE_STA[0m
+16:44:31.118 -> [0;32mI (4694) wifi_manager: No saved wifi found on startup. Starting access point.[0m
+16:44:31.118 -> [0;32mI (4704) wifi_manager: MESSAGE: ORDER_START_AP[0m
+16:44:31.118 -> [0;32mI (4724) wifi_manager: WIFI_EVENT_AP_START[0m
+16:44:31.118 -> enter
+16:44:31.118 -> [0;32mI (4724) http_server: Registering URI handlers[0m
+16:44:36.346 -> [0;32mI (9984) MT8901: msg: 1[0m
+16:44:36.379 -> [0;32mI (9994) MY_UI_LOGIC: hall:1
+16:44:36.379 -> [0m
+16:44:36.379 -> [0;32mI (9994) MY_UI_LOGIC: num:2
+16:44:36.379 -> [0m
+16:44:36.711 -> [0;32mI (10354) MT8901: msg: 1[0m
+16:44:36.744 -> [0;32mI (10394) MY_UI_LOGIC: hall:1
+16:44:36.744 -> [0m
+16:44:36.744 -> [0;32mI (10394) MY_UI_LOGIC: num:3
+16:44:36.778 -> [0m
+16:44:38.070 -> [0;32mI (11714) MT8901: DIR: 0[0m
+16:44:38.169 -> [0;32mI (11814) MT8901: msg: -1[0m
+16:44:38.268 -> [0;32mI (11894) MY_UI_LOGIC: hall:-1
+16:44:38.268 -> [0m
+16:44:38.268 -> [0;32mI (11894) MY_UI_LOGIC: num:2
+16:44:38.268 -> [0m
+16:44:38.466 -> [0;32mI (12104) MT8901: msg: -1[0m
+16:44:38.566 -> [0;32mI (12194) MY_UI_LOGIC: hall:-1
+16:44:38.566 -> [0m
+16:44:38.566 -> [0;32mI (12194) MY_UI_LOGIC: num:1
+16:44:38.566 -> [0m
+16:44:39.823 -> [0;32mI (13454) BUTTON: button was click
+16:44:39.823 -> [0m
+16:44:39.856 ->  cur btn = 1
+16:44:40.750 -> [0;32mI (14404) BUTTON: button was click
+16:44:40.783 -> [0m
+16:44:41.908 -> [0;32mI (15534) BUTTON: button was click
+16:44:41.908 -> [0m
+

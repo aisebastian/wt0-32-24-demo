@@ -1,0 +1,22 @@
+services:
+  idf:
+    build:
+      context: .
+      args:
+        IDF_VERSION: ${IDF_VERSION:-v5.3.2}
+    image: wt0-32-24-idf:${IDF_VERSION:-v5.3.2}
+    user: "${DOCKER_UID:-1000}:${DOCKER_GID:-1000}"
+    working_dir: /project
+    volumes:
+      - .:/project
+    environment:
+      ESPPORT: ${ESPPORT:-/dev/ttyUSB0}
+      HOME: /project/build
+      CCACHE_DIR: /project/build/.cache/ccache
+      XDG_CACHE_HOME: /project/build/.cache
+    devices:
+      - ${ESPPORT:-/dev/ttyUSB0}:${ESPPORT:-/dev/ttyUSB0}
+    stdin_open: true
+    tty: true
+    group_add:
+      - dialout
