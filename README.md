@@ -4,6 +4,10 @@ Open-source ESP-IDF firmware for the **ESP32-S2 WT0-32-24** board (WT240BQZ006L 
 
 The included demo exercises every on-board peripheral — LCD, hall encoder, button, haptic motor, and the four GPIO header pins — so you can verify wiring with a multimeter and the display.
 
+![WT0-32-24 board (WT-0-32-24 V1.0)](apps/wt0-32-24-demo/docs/board.jpg)
+
+![Demo firmware running on the WT0-32-24](apps/wt0-32-24-demo/docs/running-board.jpeg)
+
 ## Hardware
 
 | Feature | Pin(s) | Demo behavior |
